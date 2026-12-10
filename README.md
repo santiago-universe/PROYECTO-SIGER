@@ -10,7 +10,6 @@
 
 **Programa de Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)  
 **Competencia:** `220501093` - Evaluar requisitos de la solución de software de acuerdo con metodologías de análisis y estándares.  
-**Resultado de Aprendizaje (RAP):** `RAP 02` - Modelar las funciones del software de acuerdo con el informe de requisitos técnicos.
 
 ---
 
