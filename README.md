@@ -9,8 +9,6 @@
 ### Servicio Nacional de Aprendizaje (SENA) | Regional Boyacá – Centro Minero
 
 **Programa de Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)  
-**Competencia:** `220501093` - Evaluar requisitos de la solución de software de acuerdo con metodologías de análisis y estándares.  
-
 ---
 
 ## 1. Resumen del proyecto
